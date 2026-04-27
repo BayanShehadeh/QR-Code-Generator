@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Generator</title>
+</head>
+<body style="
+    background-color: #F2EAE0; 
+    margin: 0; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    font-family: sans-serif;
+">
+
+    <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
+        
+        <form action="/qrcode" method="post" style="display: flex; align-items: center; gap: 10px;">
+            
+            <input type="text" name="url" placeholder="Enter your text or url" required 
+                style="
+                    width: 300px;
+                    height: 50px;
+                    padding: 0 15px;
+                    border-radius: 8px;
+                    border: 2px solid #744577;
+                    outline: none;
+                    font-size: 16px;
+                    box-sizing: border-box;
+                    background-color: white;
+                ">
+            
+            <button type="submit" style="
+                width: 150px;
+                height: 50px;
+                border-radius: 8px;
+                border: none;
+                background-color: #744577;
+                color: #F2EAE0;
+                font-weight: bold;
+                font-size: 16px;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transition: opacity 0.2s;
+            ">
+                Generate QR
+            </button>
+            
+        </form>
+        
+    </div>
+
+</body>
+</html>
